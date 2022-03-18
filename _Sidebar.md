@@ -1,5 +1,4 @@
-## Javadev Apps
-  * [Installation](./Installation)
+## Javadev Apps 
   * [ESDemo](./ESDemo)
   * [EnvDemo](./EnvDemo)
   * [FcrepoDemo](./FcrepoDemo)
