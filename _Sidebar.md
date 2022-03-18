@@ -1,22 +1,22 @@
 ## Javadev Apps
-
-* ESDemo
-* EnvDemo
-* FcrepoDemo
-* FolioApiService
-* Java11Http
-* JschDemo
-* Lucene2Csv
-* LuceneDemo
-* MarcUtils
-* Misc
-* OauthDemo
-* OpenCsvDemo
-* PoiDemo
-* QuartzDemo
-* S3Demo
-* SQSDemo
-* Saml2Demo
-* SpringSecurity
-* SystemStatus
-* iTextDemo
+  * [Installation](./Installation)
+* [ESDemo](./ESDemo)
+* [EnvDemo[(./EnvDemo)
+* [FcrepoDemo[(./FcrepoDemo)
+* [FolioApiService[(./FolioApiService)
+* [Java11Http[(./Java11Http)
+* [JschDemo[(./JschDemo)
+* [Lucene2Csv[(./Lucene2Csv)
+* [LuceneDemo[(./LuceneDemo)
+* [MarcUtils[(./MarcUtils)
+* [Misc[(./Misc)
+* [OauthDemo[(./OauthDemo)
+* [OpenCsvDemo[(./OpenCsvDemo)
+* [PoiDemo[(./PoiDemo)
+* [QuartzDemo[(./QuarzDemo)
+* [S3Demo[(./S3Demo)
+* [SQSDemo[(./SQSDemo)
+* [Saml2Demo[(./Saml2Demo)
+* [SpringSecurity[(./SpringSecurity)
+* [SystemStatus[(./SystemStatus)
+* [iTextDemo[(./iTextDemo)
