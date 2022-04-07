@@ -1,6 +1,11 @@
-* Java11Http 
+# Java11Http 
 
-Examples of java 11 native http cliens
+Examples of java 11 native http clients
+
+### Contents [link](https://github.com/fereira/javadev/tree/main/Java11Http) 
+- `src/main` source code 
+- `pom.xml` maven build file
+- `scripts` shell scripts for testing
 
 ### Setup/Configuration
 
@@ -32,4 +37,5 @@ sh HttpClientSynchronous.sh
 
 ### Dependencies
 
-* java11
+- [Java 11 runtime ](https://docs.aws.amazon.com/corretto/latest/corretto-11-ug/what-is-corretto-11.html)
+- [Maven 3](https://maven.apache.org/docs/history.html)
