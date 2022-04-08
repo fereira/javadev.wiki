@@ -1,6 +1,11 @@
-* JschDemo 
+# JschDemo 
 
 Examples of Java Secure Channel apps (SSH2)
+
+### Contents [link](https://github.com/fereira/javadev/tree/main/JschDemo) 
+- `src/main` source code 
+- `pom.xml` maven build file
+- `scripts` shell scripts for testing
 
 ### Setup/Configuration
 
@@ -30,5 +35,6 @@ sh Sudo.sh
 
 ### Dependencies
 
-* java11
-* see pom.xml for other dependencies
+- [Java 11 runtime ](https://docs.aws.amazon.com/corretto/latest/corretto-11-ug/what-is-corretto-11.html)
+- [Maven 3](https://maven.apache.org/docs/history.html)
+- The Bash shell. 
