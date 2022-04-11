@@ -1,6 +1,6 @@
-# iTestDemo
+# iTextDemo
 
-iTestS3 demo - write PDF files
+iText demo - write PDF files
 
 ### Contents [link](https://github.com/fereira/javadev/tree/main/S3Demo) 
 - `src/main` source code
@@ -22,7 +22,10 @@ Use maven to compile the code
 
 ```
 cd scripts
-sh DownloadObject.sh
+sh FirstPdf.sh
+sh PdfReadExample.sh
+sh PositionPdf.sh
+sh ReadAndUsePdf.sh
 ```
 
 ### Dependencies
